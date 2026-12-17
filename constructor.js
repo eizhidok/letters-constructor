@@ -293,6 +293,7 @@ const COLORS = [   // все цвета — филаменты Bambu Lab; hex п
   {id: "lilac",    name: "Сиреневый",      fil: "Lilac Purple, PLA Matte",    hex: "#B19BD6", rough: .8},
   {id: "indigo",   name: "Индиго",         fil: "Indigo Purple, PLA Basic",   hex: "#4A2F6B", rough: .45},
   {id: "plum",     name: "Сливовый",       fil: "Plum, PLA Matte",            hex: "#B23A78", rough: .8},
+  {id: "magenta",   name: "Малиновый",         fil: "Magenta, PLA Basic",     hex: "#ff00ff", rough: .8},
   {id: "sakura",   name: "Сакура",         fil: "Sakura Pink, PLA Matte",     hex: "#EBB2D0", rough: .8},
   {id: "powder",   name: "Розовое молоко",       fil: "Milky Pink, PLA Pure",       hex: "#F6CFCB", rough: .6},
   {id: "silk_blue",  name: "Шёлк голубой",   fil: "Baby Blue, PLA Silk+", hex: "#A9C6EE", silk: true},
